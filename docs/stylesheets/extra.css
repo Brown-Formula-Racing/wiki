@@ -1,0 +1,223 @@
+/* Minimal black-and-white theme with Inter typography */
+:root {
+  --md-text-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Light mode: crisp white surface, pure black ink, hairline borders */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #ffffff;
+  --md-primary-fg-color--light: #f5f5f5;
+  --md-primary-fg-color--dark: #e5e5e5;
+  --md-primary-bg-color: #111111;
+  --md-primary-bg-color--light: #555555;
+  --md-accent-fg-color: #111111;
+  --md-typeset-a-color: #111111;
+  --md-default-bg-color: #ffffff;
+  --md-default-fg-color: #111111;
+  --md-default-fg-color--light: #525252;
+  --md-default-fg-color--lighter: #737373;
+  --md-default-fg-color--lightest: #e5e5e5;
+  --md-code-bg-color: #f5f5f5;
+  --md-footer-bg-color: #ffffff;
+  --md-footer-bg-color--dark: #fafafa;
+  --md-footer-fg-color: #525252;
+  --md-footer-fg-color--light: #737373;
+  --md-footer-fg-color--lighter: #a3a3a3;
+}
+
+/* Dark mode: pure black surface, crisp white ink */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0a0a0a;
+  --md-primary-fg-color--light: #171717;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #fafafa;
+  --md-primary-bg-color--light: #a3a3a3;
+  --md-accent-fg-color: #ffffff;
+  --md-typeset-a-color: #ffffff;
+  --md-default-bg-color: #0a0a0a;
+  --md-default-fg-color: #fafafa;
+  --md-default-fg-color--light: #a3a3a3;
+  --md-default-fg-color--lighter: #737373;
+  --md-default-fg-color--lightest: #262626;
+  --md-code-bg-color: #171717;
+  --md-footer-bg-color: #0a0a0a;
+  --md-footer-bg-color--dark: #0a0a0a;
+  --md-footer-fg-color: #a3a3a3;
+}
+
+/* Switch cleanly between light and dark logos in header and mobile drawer */
+.md-logo img.site-logo--light {
+  display: block;
+}
+
+.md-logo img.site-logo--dark {
+  display: none !important;
+}
+
+[data-md-color-scheme="slate"] .md-logo img.site-logo--light {
+  display: none !important;
+}
+
+[data-md-color-scheme="slate"] .md-logo img.site-logo--dark {
+  display: block !important;
+}
+
+/* Flat minimal header with hairline bottom border instead of drop shadow */
+.md-header {
+  box-shadow: none;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-header--shadow {
+  box-shadow: none;
+}
+
+.md-header__button.md-logo {
+  padding: 0.2rem 0.4rem;
+  margin-right: 0.4rem;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 2rem;
+  width: auto;
+}
+
+/* Subtle search input styling on white/black header */
+.md-search__form {
+  background-color: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.375rem;
+}
+
+/* Compact typography & layout so more information fits cleanly */
+.md-grid {
+  max-width: 72rem;
+}
+
+.md-typeset {
+  font-size: 0.72rem;
+  line-height: 1.52;
+}
+
+.md-typeset h1 {
+  font-size: 1.55rem;
+  margin-bottom: 0.85rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.15rem;
+  margin-top: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.md-typeset h3 {
+  font-size: 0.95rem;
+  margin-top: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset p,
+.md-typeset ul,
+.md-typeset ol {
+  margin-top: 0.55em;
+  margin-bottom: 0.55em;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.68rem;
+}
+
+.md-typeset a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-color: var(--md-default-fg-color--lighter);
+}
+
+.md-typeset a:hover {
+  text-decoration-color: var(--md-default-fg-color);
+}
+
+/* Minimal compact left sidebar */
+.md-sidebar--primary {
+  border-right: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-nav {
+  font-size: 0.65rem;
+  line-height: 1.35;
+}
+
+.md-nav__item .md-nav__link {
+  margin-top: 0.35em;
+}
+
+.md-nav__link--active {
+  font-weight: 600;
+}
+
+/* Monochrome admonitions */
+.md-typeset .admonition,
+.md-typeset details {
+  font-size: 0.68rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 3px solid var(--md-default-fg-color);
+  box-shadow: none;
+  background-color: var(--md-code-bg-color);
+}
+
+.md-typeset .admonition-title,
+.md-typeset summary {
+  background-color: transparent;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* Footer hairline divider */
+.md-footer {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* Minimal compact subsystem grid cards */
+.wiki-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.7rem;
+  margin: 0.9rem 0;
+}
+
+.wiki-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.375rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--md-default-bg-color);
+  transition: border-color 0.15s ease;
+}
+
+.wiki-card:hover {
+  border-color: var(--md-default-fg-color);
+}
+
+.wiki-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.3rem;
+  font-size: 0.85rem;
+}
+
+.wiki-card h3 a {
+  text-decoration: none;
+}
+
+.wiki-card p {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+}

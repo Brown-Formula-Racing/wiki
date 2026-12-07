@@ -1,0 +1,84 @@
+site_name: Brown Formula Racing Wiki
+site_description: Engineering documentation, processes, and lessons learned across all vehicle subsystems.
+site_url: https://brown-formula-racing.github.io/wiki/
+repo_url: https://github.com/Brown-Formula-Racing/wiki
+repo_name: Brown-Formula-Racing/wiki
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/logo-light.png
+  favicon: assets/logo-light.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: black
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: white
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Structures:
+      - structures/index.md
+      - Chassis: structures/chassis/index.md
+      - Steering: structures/steering/index.md
+      - Brakes: structures/brakes/index.md
+      - Composites: structures/composites/index.md
+  - Vehicle Dynamics:
+      - vehicle-dynamics/index.md
+      - Suspension:
+          - vehicle-dynamics/suspension/index.md
+          - Wheel Alignment: vehicle-dynamics/suspension/wheel-alignment.md
+      - Aerodynamics: vehicle-dynamics/aerodynamics/index.md
+  - Powertrain:
+      - powertrain/index.md
+      - Drivetrain: powertrain/drivetrain/index.md
+      - Engine:
+          - powertrain/engine/index.md
+          - Clutch Replacement: powertrain/engine/clutch-replacement.md
+          - Oil Change: powertrain/engine/oil-change.md
+      - Intake: powertrain/intake/index.md
+      - Exhaust: powertrain/exhaust/index.md
+      - Shifting: powertrain/shifting/index.md
+  - Electronics:
+      - electronics/index.md
+      - Wiring Harness: electronics/wiring-harness/index.md

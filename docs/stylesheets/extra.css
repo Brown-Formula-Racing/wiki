@@ -231,3 +231,35 @@
   font-size: 0.75rem;
   color: var(--md-default-fg-color--light);
 }
+
+/* Compact max dimensions and auto-captions for images embedded in markdown pages */
+.md-typeset figure.wiki-figure {
+  display: table;
+  margin: 0.75rem 0;
+  max-width: min(100%, 420px);
+}
+
+.md-typeset img:not(.twemoji) {
+  display: block;
+  max-width: min(100%, 420px);
+  max-height: 300px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0.375rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  margin: 0.65rem 0;
+}
+
+.md-typeset figure.wiki-figure img:not(.twemoji) {
+  margin: 0;
+}
+
+.md-typeset figcaption.wiki-figcaption {
+  display: table-caption;
+  caption-side: bottom;
+  margin-top: 0.35rem;
+  font-size: 0.65rem;
+  line-height: 1.4;
+  color: var(--md-default-fg-color--light);
+}

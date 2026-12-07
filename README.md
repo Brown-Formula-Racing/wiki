@@ -15,10 +15,6 @@ python -m venv .venv
 
 Then open `http://127.0.0.1:8000` in your browser.
 
-## Replacing the Logo Placeholder
-
-Replace `docs/assets/logo.svg` with your team's logo (SVG or PNG). If you use a different filename, update `theme.logo` and `theme.favicon` in `mkdocs.yml`.
-
 ## Deploying to GitHub Pages
 
 1. Push this repository to GitHub (default branch `main`).

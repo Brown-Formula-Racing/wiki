@@ -75,12 +75,22 @@
 .md-header__button.md-logo {
   padding: 0.2rem 0.4rem;
   margin-right: 0.4rem;
+  flex-shrink: 0;
 }
 
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
-  height: 2rem;
-  width: auto;
+  height: 1.65rem;
+  width: auto !important;
+  max-width: none;
+  object-fit: contain;
+}
+
+.md-nav__button.md-logo img,
+.md-nav__button.md-logo svg {
+  height: 1.8rem;
+  width: auto !important;
+  object-fit: contain;
 }
 
 /* Subtle search input styling on white/black header */

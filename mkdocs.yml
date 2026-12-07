@@ -8,7 +8,7 @@ theme:
   name: material
   custom_dir: overrides
   logo: assets/logo-light.png
-  favicon: assets/logo-light.png
+  favicon: assets/favicon.png
   font:
     text: Inter
     code: JetBrains Mono

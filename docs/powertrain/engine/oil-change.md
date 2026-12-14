@@ -1,6 +1,6 @@
 # Oil Change
 
-*Last updated: 2026-12-07 | Author: Luke Rhoads
+Last updated: 2026-12-07 | Author: Luke Rhoads
 
 ## Overview
 
